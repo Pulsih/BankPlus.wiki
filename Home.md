@@ -84,4 +84,4 @@ From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, the
 
 `Material: HEAD-<textureData,textureSignature>` This is the harder method, you can do it by selecting and uploading a custom skin, with the head that you want use, for example you can download a skin on [NameMC](https://it.namemc.com/) and upload it on [MineSkin](https://mineskin.org/), once uploaded, you will be able to see 2 long values:
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="Odt4E3Q"><a href="https://imgur.com/Odt4E3Q">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+[Imgur](https://imgur.com/Odt4E3Q)
