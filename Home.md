@@ -63,4 +63,26 @@ The lore of the item, the lore can also be removed in case you don't want it.
 ### `Glowing`
 Set if the item will glow or not.
 
-## Items Actions:
+***
+
+## **Items Actions**
+
+### `Action.Action-Type`
+The action types must be `WITHDRAW` or `DEPOSIT`.
+
+### `Action.Amount`
+Is the amount of the `Actions.Action-Type`, you can choose between a `Number`, `HALF`, `ALL` and `CUSTOM`.
+
+The `Number` must be a number, like 500, Example:
+`Action:
+   Action-Type: "WITHDRAW"
+   Amount: 500`
+
+This section will withdraw 500 Money when clicking the item.
+
+The amount `HALF` means half of your money, this action is automatic.
+The amount `ALL` means all of your money, this action is automatic.
+
+The amount `CUSTOM`, will close the GUI, and will let the player deposit / withdraw a custom-amount, by typing in chat a number.
+
+***
