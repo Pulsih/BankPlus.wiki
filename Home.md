@@ -6,8 +6,6 @@ This plugin is an Economy Plugin, that works like banks in real life! You can `d
 
 # **GUI**
 
-![https://imgur.com/tsntzic](https://imgur.com/tsntzic)
-
 ## **GUI Options**
 
 ### `Enabled: true`
