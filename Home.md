@@ -101,6 +101,6 @@ From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, the
 
 In the config, you will need to take these 2 values, and put them in this order: `HEAD-<textureData,textureSignature>`, don't add spaces, and anything else.
 
-Once you did that, your done! You will be able to see your custom head!
+Once you did that, your done! You will be able to see your custom ![head](https://imgur.com/RU0Y04M)!
 
 ***
