@@ -25,8 +25,10 @@ Lines are the lines of the GUI, `3` means that the gui will have __3 lines__, (`
 ### `Update-Delay: 1`
 The update delay is the __delay__ where the gui will be updated, you can put the delay to `0` to disable this option.
 
+***
 
-### `Filler`
+## **GUI Filler**
+
 The filler is divided in more parts:
 
 
@@ -44,7 +46,7 @@ This will enabled the __GUI Filler__, the GUI Filler is a features that will `au
 
 ***
 
-## GUI Items
+## **GUI Items**
 
 ### `Material`
 The __Type__ of the item placed in the GUI.
