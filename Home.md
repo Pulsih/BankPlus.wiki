@@ -82,6 +82,10 @@ From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, the
 
 `Material: HEAD-ThePlayerName` This will return the head of the player choosen after `HEAD-`.
 
-`Material: HEAD-<textureData,textureSignature>` This is the harder method, you can do it by selecting and uploading a custom skin, with the head that you want use, for example you can download a skin on [NameMC](https://it.namemc.com/) and upload it on [MineSkin](https://mineskin.org/), once uploaded, you will be able to see 2 long values:
+`Material: HEAD-<textureData,textureSignature>` This is the harder method, you can do it by selecting and uploading a custom skin, with the head that you want use, for example you can download a skin on [NameMC](https://it.namemc.com/) and upload it on [MineSkin](https://mineskin.org/), once uploaded, you will be able to see 2 long [values](https://imgur.com/Odt4E3Q).
 
-[Imgur](https://imgur.com/Odt4E3Q)
+In the config, you will need to take these 2 values, and put them in this order: `HEAD-<textureData,textureSignature>`, don't add spaces, and anything else.
+
+Once you did that, your done! You will be able to see your custom head!
+
+***
