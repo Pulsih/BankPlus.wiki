@@ -67,16 +67,21 @@ The action types must be `WITHDRAW` or `DEPOSIT`.
 `Action.Amount`
 Is the amount of the `Actions.Action-Type`, you can choose between a `Number`, `HALF`, `ALL` and `CUSTOM`.
 
-The `Number` must be a number, like 500, Example:
-`Action:
-   Action-Type: "WITHDRAW"
-   Amount: 500`
-
-This section will withdraw 500 Money when clicking the item.
-
-The amount `HALF` means half of your money, this action is automatic.
-The amount `ALL` means all of your money, this action is automatic.
-
-The amount `CUSTOM`, will close the GUI, and will let the player deposit / withdraw a custom-amount, by typing in chat a number.
+`Number` must be a number, like 500.
+`HALF` means half of your money, this action is automatic.
+`ALL` means all of your money, this action is automatic.
+`CUSTOM` will close the GUI, and will let the player deposit / withdraw a custom-amount, by typing in chat a number.
 
 ***
+
+## GUI Heads
+
+From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
+
+`Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
+
+`Material: HEAD-ThePlayerName` This will return the head of the player choosen after `HEAD-`.
+
+`Material: HEAD-<textureData,textureSignature>` This is the harder method, you can do it by selecting and uploading a custom skin, with the head that you want use, for example you can download a skin on [NameMC](https://it.namemc.com/) and upload it on [MineSkin](https://mineskin.org/), once uploaded, you will be able to see 2 long values:
+
+[img]https://i.imgur.com/Odt4E3Q.png[/img]
