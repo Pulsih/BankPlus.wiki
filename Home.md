@@ -26,5 +26,5 @@ The update delay is the __delay__ where the gui will be updated, you can put the
 ## `Filler`
 The filler is divided in more parts:
 
-# `Filler.Enabled: true`
+### `Filler.Enabled: true`
 This will enabled the __GUI Filler__, the GUI Filler is a features that will `automatically fill` the GUI with the material given in the config.
