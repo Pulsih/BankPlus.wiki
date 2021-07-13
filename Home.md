@@ -1,30 +1,30 @@
-### Welcome to the BankPlus wiki!
+# Welcome to the BankPlus wiki!
 
 
 ***
 
 
-### **Basics**
+# **Basics**
 This plugin is an Economy Plugin, that works like banks in real life! You can `deposit` money in your bank and `withdraw` them later, you have a lot of more `custom features` like `interest`, `sounds`, `messages editable` and `GUI's`
 
 ***
 
-### **GUI**
+# **GUI**
 
-## `Enabled: true`
+### `Enabled: true`
 If this option is __Enabled__ (`true`), typing /bank will open this gui, istead of sending the `Balance` message.
 
-## `Title: &a&lGui Bank`
+### `Title: &a&lGui Bank`
 This is the title that will be __displayed__ in the GUI.
 
-## `Lines: 3`
+### `Lines: 3`
 Lines are the lines of the GUI, `3` means that the gui will have __3 lines__, (`27 spaces`).
 
-## `Update-Delay: 1`
+### `Update-Delay: 1`
 The update delay is the __delay__ where the gui will be updated, you can put the delay to `0` to disable this option.
 
-## `Filler`
+### `Filler`
 The filler is divided in more parts:
 
-### `Filler.Enabled: true`
+`Filler.Enabled: true`
 This will enabled the __GUI Filler__, the GUI Filler is a features that will `automatically fill` the GUI with the material given in the config.
