@@ -65,7 +65,7 @@ Set if the item will glow or not.
 
 ***
 
-## **Items Actions**
+## **Item Actions**
 
 ### `Action.Action-Type`
 The action types must be `WITHDRAW` or `DEPOSIT`.
