@@ -93,7 +93,7 @@ Is the amount of the `Actions.Action-Type`, you can choose between a `Number`, `
 
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
-`Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
+`Material: HEAD-%player_name%` This will return the head of the player that is opening the GUI.
 
 `Material: HEAD[ThePlayerName]` This will return the head of the player choosen between `[]`.
 
