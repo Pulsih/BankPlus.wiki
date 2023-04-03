@@ -76,16 +76,12 @@ Set if the item will glow or not.
 
 ## **Item Actions**
 
-`Action.Action-Type`
-The action types must be `WITHDRAW` or `DEPOSIT`.
+![image](https://user-images.githubusercontent.com/74119488/229479125-e23f405d-760e-4348-973c-31efe34a4693.png)
+The item actions are now updated and they are much more `flexible` and allow you to execute `more than 1 action per click`!
+You can have a list of all possible actions in this screenshot.
 
-`Action.Amount`
-Is the amount of the `Actions.Action-Type`, you can choose between a `Number`, `HALF`, `ALL` and `CUSTOM`.
-
-`Number` must be a number, like 500.
-`HALF` means half of your money, this action is automatic.
-`ALL` means all of your money, this action is automatic.
-`CUSTOM` will close the GUI, and will let the player deposit / withdraw a custom-amount, by typing in chat a number.
+If you are still using the old format, i strongly advice to update them to that style, to avoid problems and increase the performance.
+BankPlus will **still accept** the old format but it will be a bit **slower** and may cause **problems**.
 
 ***
 
