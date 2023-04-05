@@ -84,6 +84,8 @@ You can have a list of all possible actions in this screenshot.
 If you are still using the old format, i strongly advice to update them to that style, to avoid problems and increase the performance.
 BankPlus will **still accept** the old format but it will be a bit **slower** and may cause **problems**.
 
+*THIS IS ONLY FOR THE USERS THAT ARE USING THE ALPHA VERSION THAT YOU WILL FIND IN MY DISCORD, IF YOU ARE NOT USING AN ALPHA VERSION DO NOT UPDATE YOUR ACTIONS!*
+
 Examples of actions:
 
 ![image](https://user-images.githubusercontent.com/74119488/229480090-41a601ac-08cd-4644-bde9-c40e33340af3.png)
