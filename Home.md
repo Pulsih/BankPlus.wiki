@@ -3,24 +3,6 @@
 # **Basics**
 This plugin is an Economy Plugin, that works like banks in real life! You can `deposit` money in your bank and `withdraw` them later, you have a lot of more `custom features` like `interest`, `sounds`, `messages editable` and `GUI's`
 
-
-# **GUI**
-
-The GUI support `Placeholders` in __lore__ and __displayname__.
-
-In case you don't have PlaceholderAPI installed
-You can use Local placeholders:
-`%player_name%` -> Return the player name.
-
-`%balance%` -> Return player balance.
-
-`%balance_formatted%` -> Return player balance formatted.
-
-`%balance_formatted_long%` -> Return player balance formatted without decimals.
-
-`%interest_cooldown%` -> Return the interest cooldown.
-
-
 ***
 
 ## **GUI Options**
