@@ -107,6 +107,6 @@ From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, the
 `Material: HEAD-<textureValue>` You can use custom heads from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, click on it, and while scrolling down you will be able to see a part, called `Others`.
 In this part, you will need to copy the `Key-Value`, and put it like that: `"HEAD-<key>"`
 
-Once you did that, your done! You will be able to see your custom head!
+Once you did that, you're done! You will be able to see your custom head!
 
 ***
