@@ -1,5 +1,39 @@
-## **Item actions**
+## **GUI Options**
+`Title: &a&lGui Bank`
+This is the title that will be __displayed__ in the GUI.
 
+`Lines: 3`
+Lines are the lines of the GUI, `3` means that the gui will have __3 lines__, (`27 spaces`).
+
+`Update-Delay: 1`
+The update delay is the __delay__ where the gui will be updated, you can put the delay to `0` to disable this option.
+
+  
+## **GUI Items**
+Path | Description
+------------ | ------------
+Material: "TYPE" | The type of the item placed in the GUI.
+CustomModelData: NUMBER | If your server is on 1.14.4 or higher, you can use the custom model data.
+Displayname: "Item Name" | The name of the item placed in the GUI.
+Slot: NUMBER | The slot where the item will be placed in the GUI.
+Lore: LIST OF STRINGS | The lore of the item, the lore can also be removed in case you don't want it.
+Glowing: BOOLEAN (true / false) | Set if the item will glow or not.
+
+  
+## **GUI Heads**
+From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
+
+`Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
+
+`Material: HEAD[playerName]` This will return the head of the player choosen between `[]`.
+
+`Material: HEAD-<textureValue>` You can use custom heads from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, click on it, and while scrolling down you will be able to see a part, called `Others`.
+In this part, you will need to copy the `Key-Value`, and put it like that: `"HEAD-<key>"`
+
+Once you did that, you're done! You will be able to see your custom head!
+
+  
+## **Item actions**
 ![image](https://user-images.githubusercontent.com/74119488/229479125-e23f405d-760e-4348-973c-31efe34a4693.png)
 
 The item actions are now updated and they are much more `flexible` and allows you to execute `more than 1 action per click`!
@@ -15,7 +49,7 @@ Examples of actions:
 ![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
 ![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
 
-
+  
 ## **Default bank file**
 ```yml
 # If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki
