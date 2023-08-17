@@ -1,7 +1,7 @@
 Here you have a list of all permissions (If you are searching command permissions click [here](https://github.com/Pulsih/BankPlus/wiki/Commands)!):
 
 Permission | Usage
-------------- | -------------
+----------------- | -------------
 bankplus.deposit.bypass-taxes | Bypass the deposit taxes.
 bankplus.notify | Notify the player if there is a new bankplus update.
 bankplus.receive.interest | Allow the player to receive online interest (The permission for the offline interest is customizable in the config.yml, by default it also is __bankplus.receive.interest__).
