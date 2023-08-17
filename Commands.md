@@ -1,3 +1,5 @@
+Command aliases: `bankp`, `bp`.
+
 Command | Permission | Description
 ------------- | ------------- | -------------
 /banktop | bankplus.banktop | View the bankplus BankTop.
