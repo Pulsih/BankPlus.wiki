@@ -1,4 +1,4 @@
-`Support Formatting`: Means that the placeholder will return a number, and you can choose a format for, example: `%bankplus_capacity_formatted%` / `%bankplus_capacity_formatted_long%` / `%bankplus_capacity_formatted_long%`
+`Support Formatting`: Means that the placeholder will return a number, and you can choose a format for, example: __%bankplus_capacity_formatted%__ / __%bankplus_capacity_formatted_long%__ / __%bankplus_capacity_formatted_long%__
 
 `Support Specify BankName`: Means that you can choose the target bank from where taking the informations, example: `%bankplus_capacity{Bank2}%`
 
