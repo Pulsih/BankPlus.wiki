@@ -56,28 +56,6 @@ Set if the item will glow or not.
 
 ***
 
-## **Item Actions**
-
-![image](https://user-images.githubusercontent.com/74119488/229479125-e23f405d-760e-4348-973c-31efe34a4693.png)
-
-The item actions are now updated and they are much more `flexible` and allow you to execute `more than 1 action per click`!
-You can have a list of all possible actions in this screenshot.
-
-If you are still using the old format, i strongly advice to update them to that style, to avoid problems and increase the performance.
-BankPlus will **still accept** the old format but it will be a bit **slower** and may cause **problems**.
-
-**THIS IS ONLY FOR THE USERS THAT ARE USING THE ALPHA VERSION THAT YOU WILL FIND IN MY DISCORD, IF YOU ARE NOT USING AN ALPHA VERSION DO NOT UPDATE YOUR ACTIONS!**
-
-Examples of actions:
-
-![image](https://user-images.githubusercontent.com/74119488/229480090-41a601ac-08cd-4644-bde9-c40e33340af3.png)
-![image](https://user-images.githubusercontent.com/74119488/229480129-d7af5aa1-830a-48f5-ad83-fbb1b0c84926.png)
-![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
-![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
-
-
-***
-
 ## GUI Heads
 
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
