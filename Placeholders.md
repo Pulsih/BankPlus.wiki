@@ -10,6 +10,11 @@ Identifier | Support Formatting | Support Specify BankName | Description
 %bankplus_banktop_money_{num}% | no | no | Returns the money of the player in the selected position of the banktop. (config.yml to format)
 %bankplus_banktop_name_{num}% | no | no | Returns the name of the player in the selected position of the banktop.
 %bankplus_banktop_position% | no | no | Returns the position of the player in the banktop.
+%bankplus_calculate_deposit_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to deposit (num).
+%bankplus_calculate_deposit_taxes_percentage_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected percentage of player bank balance (num).
+%bankplus_calculate_withdraw_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to withdraw (num).
+%bankplus_calculate_withdraw_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of taxes (num).
+%bankplus_calculate_withdraw_taxes_percentage_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of taxes (num).
 %bankplus_capacity% | yes | yes | Returns the capacity of the bank.
 %bankplus_debt% | yes | no | Returns the debt of the player.
 %bankplus_deposit_taxes% | no | no | Returns taxes rate for the deposit transactions.
