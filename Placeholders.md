@@ -15,8 +15,13 @@ Identifier | Support Formatting | Support Specify BankName | Description
 %bankplus_deposit_taxes% | no | no | Returns taxes rate for the deposit transactions.
 %bankplus_interest_cooldown% | no | no | Returns how much time is left for the interest to be given.
 %bankplus_interest_cooldown_millis% | no | no | Returns the cooldown but in milliseconds.
-%bankplus_interest_rate% | yes | yes | Returns the rate of the interest for that player.
+%bankplus_interest_rate% | no | yes | Returns the rate of the interest for that player.
 %bankplus_level% | no | yes | Returns the current level of the bank.
+%bankplus_next_level% | no | yes | Returns the next level of the bank.
+%bankplus_next_level_capacity% | yes | yes | Returns the next bank level capacity.
+%bankplus_next_level_interest_rate% | no | yes | Returns the next bank level interest rate.
+%bankplus_next_level_offline_interest_rate% | no | yes | Returns the next bank level offline interest rate.
 %bankplus_next_interest% | yes | yes | Returns the expected amount of money from the next interest.
 %bankplus_next_level_cost% | yes | yes | Returns the price to upgrade the bank.
+%bankplus_offline_interest_rate% | no | yes | Returns the rate of the offline interest for that player.
 %bankplus_withdraw_taxes% | no | no | Returns taxes rate for the withdraw transactions.
