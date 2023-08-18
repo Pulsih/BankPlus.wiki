@@ -13,7 +13,6 @@ Identifier | Support Formatting | Support Specify BankName | Description
 %bankplus_calculate_deposit_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to deposit (num).
 %bankplus_calculate_deposit_taxes_percentage_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected percentage of player bank balance (num).
 %bankplus_calculate_withdraw_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to withdraw (num).
-%bankplus_calculate_withdraw_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of taxes (num).
 %bankplus_calculate_withdraw_taxes_percentage_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of taxes (num).
 %bankplus_capacity% | yes | yes | Returns the capacity of the bank.
 %bankplus_debt% | yes | no | Returns the debt of the player.
