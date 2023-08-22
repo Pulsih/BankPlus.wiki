@@ -56,13 +56,13 @@ If your old action looks like this:
 
 All you have to do is:
 
-- Rename `Action:` with `Actions:`
+- Rename `Action:` with `Actions:`  
 ![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
 
-- Get rid of all the lines under "Actions"
+- Get rid of all the lines under "Actions"  
 ![image](https://github.com/Pulsih/BankPlus/assets/74119488/b5299796-91fe-4f15-a13c-41ae0e36e63c)
 
-- And now replace your action (in this example "Withdraw") with the new format style!
+- And now replace your action (in this example "Withdraw") with the new format style!  
 ![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
 
 And you are done!
