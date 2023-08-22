@@ -49,6 +49,23 @@ Examples of actions:
 ![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
 ![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
 
+**How to upgrade the actions to the new format?**
+
+If your old action looks like this:
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
+
+All you have to do is:
+
+- Rename `Action:` with `Actions:`
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
+
+- Get rid of all the lines under "Actions"
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/b5299796-91fe-4f15-a13c-41ae0e36e63c)
+
+- And now replace your action (in this example "Withdraw") with the new format style!
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
+
+And you are done!
   
 ## **Default bank file**
 ```yml
