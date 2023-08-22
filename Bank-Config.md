@@ -58,6 +58,22 @@ All you have to do is:
 
 - Rename `Action:` with `Actions:`
   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
 
 - Get rid of all the lines under "Actions"
