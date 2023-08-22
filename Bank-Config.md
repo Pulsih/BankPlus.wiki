@@ -52,8 +52,10 @@ Examples of actions:
 **How to upgrade the actions to the new format?**
 
 If your old action looks like this:
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
 
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
+  
+  
 All you have to do is:
 
 - Rename `Action:` with `Actions:`
@@ -70,7 +72,7 @@ All you have to do is:
 ![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
 
 
-And you are done!
+And you are done! To see the full list of available actions check the screenshot above.
   
 ## **Default bank file**
 ```yml
