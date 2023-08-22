@@ -49,7 +49,8 @@ Examples of actions:
 ![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
 ![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
 
-# **How to upgrade the actions to the new format?**
+
+## **How to upgrade the actions to the new format?**
 
 If your old action looks like this:
 
