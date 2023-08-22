@@ -73,7 +73,7 @@ All you have to do is:
 ![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
 
 
-And you are done! To see the full list of available actions check the screenshot above.
+And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
   
 ## **Default bank file**
 ```yml
