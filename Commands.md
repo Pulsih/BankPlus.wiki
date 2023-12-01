@@ -15,7 +15,7 @@ Command | Permission | Description
 /bank help| bankplus.help | Show the help message.
 /bank interest | bankplus.interest | View the time left for the interest.
 /bank interestMillis | bankplus.interestmillis | View the time left for the interest in milliseconds.
-/bank loan | bankplus.loan| Send a loan request to a player, the money will be then gave back to the sender after the specified amount of time.
+/bank loan | bankplus.loan | Send a loan request to a player, the money will be then gave back to the sender after the specified amount of time.
 /bank open | bankplus.open | Open the selected bank.
 /bank pay | bankplus.pay | Make a payment to a player.
 /bank remove | bankplus.remove | Remove an amount of money from a player bank.
