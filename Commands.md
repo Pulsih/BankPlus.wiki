@@ -24,6 +24,8 @@ Command | Permission | Description
 /bank restartInterest | bankplus.restartinterest| Restart the interest cooldown, without giving the interest.
 /bank saveAllData | bankplus.savealldata | Save all player data (Money, Bank levels, Debts, Interest).
 /bank set | bankplus.set | Set an amount of money to the player bank.
+/bank setLevel | bankplus.setlevel | Set the bank level of the selected player.
+/bank transfer | bankplus.transfer | In case you enable MySQL, use this command to move the playerdata from the files to the database (and vice versa).
 /bank updateBankTop | bankplus.updatebanktop | Manually update the BankTop.
 /bank upgrade | bankplus.upgrade | Upgrade the selected bank.
 /bank view | bankplus.view | View the bank balance of another player.
