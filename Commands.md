@@ -22,7 +22,7 @@ Command | Permission | Description
 /bank reload | bankplus.reload | Attempt to reload the plugin.
 /bank resetall | bankplus.resetall | Command useful to reset all playerdata.
 /bank restartInterest | bankplus.restartinterest| Restart the interest cooldown, without giving the interest.
-/bank saveAllBankBalances | bankplus.saveallbankbalances | Manually save all online bank balances to the player files.
+/bank saveAllData | bankplus.savealldata | Save all player data (Money, Bank levels, Debts, Interest).
 /bank set | bankplus.set | Set an amount of money to the player bank.
 /bank updateBankTop | bankplus.updatebanktop | Manually update the BankTop.
 /bank upgrade | bankplus.upgrade | Upgrade the selected bank.
