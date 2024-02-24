@@ -326,18 +326,6 @@ Items:
       - "[DEPOSIT] CUSTOM"
 ```
 
-  
-## **GUI Items**
-Path | Description
------------- | ------------
-Material: "TYPE" | The type of the item placed in the GUI.
-CustomModelData: NUMBER | If your server is on 1.14.4 or higher, you can use the custom model data.
-Displayname: "Item Name" | The name of the item placed in the GUI.
-Slot: NUMBER | The slot where the item will be placed in the GUI.
-Lore: LIST OF STRINGS | The lore of the item, the lore can also be removed in case you don't want it.
-Glowing: BOOLEAN (true / false) | Set if the item will glow or not.
-
-  
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
