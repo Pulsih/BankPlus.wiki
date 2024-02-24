@@ -2,10 +2,10 @@
 Here you can see the full bank config updated with all explanations.
 ```yaml
 # If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
-Title: "&a&lBANK"
-Lines: 5
-Update-Delay: 10 #In ticks, put 0 to disable
-Filler:
+Title: "&a&lBANK" # You can use color codes or HEX, it must be not null.
+Lines: 5 # You can choose a max of 6 and a minimum of 1
+Update-Delay: 10 #In ticks, put 0 to disable | The delay in ticks where the lore will update
+Filler: # This is a way to fill the empty spaces in the gui with a common item.
   Enabled: true
   Material: "WHITE_STAINED_GLASS_PANE"
   Glowing: false
@@ -16,7 +16,8 @@ Filler:
 Settings:
   # The permission needed to open the bank, remove
   # or put "" to make it accessible to everyone.
-  Permission: "bankplus.use"
+  Permission: "bankplus.use" 
+  # The permission to access the bank with the command /bank, if not accessible, the interest won't work unless you enable the option below and the banktop won't calculate the money in this bank.
 
   # Enable this setting to allow players to receive
   # interest even if they cannot access the
@@ -28,7 +29,7 @@ Settings:
   # banks-gui if the multiple-banks module is enabled.
   #
   # You can also use heads and placeholders.
-  BanksGuiItem:
+  BanksGuiItem: # The section below is used when enabling the multiple banks gui. It is pretty much self explanatory.
     # The item showed in the banks gui
     # if this bank is available.
     Available:
@@ -228,7 +229,8 @@ Items:
     Amount: 1
     Slot: 32
     Displayname: "&8&l[&a&lUPGRADE &9&lBANK&8&l]"
-    Lore:
+    Lore: 
+    # This is a way to show different lores at different levels. Use "Default" as default lore, and put the number of the level to show that lore at that selected level.
       Default:
         - ""
         - "&7Upgrade your bank to the next level!"
