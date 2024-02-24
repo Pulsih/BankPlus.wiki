@@ -1,82 +1,6 @@
-## **GUI Options**
-`Title: &a&lGui Bank`
-This is the title that will be __displayed__ in the GUI.
-
-`Lines: 3`
-Lines are the lines of the GUI, `3` means that the gui will have __3 lines__, (`27 spaces`).
-
-`Update-Delay: 1`
-The update delay is the __delay__ where the gui will be updated, you can put the delay to `0` to disable this option.
-
-  
-## **GUI Items**
-Path | Description
------------- | ------------
-Material: "TYPE" | The type of the item placed in the GUI.
-CustomModelData: NUMBER | If your server is on 1.14.4 or higher, you can use the custom model data.
-Displayname: "Item Name" | The name of the item placed in the GUI.
-Slot: NUMBER | The slot where the item will be placed in the GUI.
-Lore: LIST OF STRINGS | The lore of the item, the lore can also be removed in case you don't want it.
-Glowing: BOOLEAN (true / false) | Set if the item will glow or not.
-
-  
-## **GUI Heads**
-From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
-
-`Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
-
-`Material: HEAD[playerName]` This will return the head of the player choosen between `[]`.
-
-`Material: HEAD-<textureValue>` You can use custom heads from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, click on it, and while scrolling down you will be able to see a part, called `Others`.
-In this part, you will need to copy the `Key-Value`, and put it like that: `"HEAD-<key>"`
-
-Once you did that, you're done! You will be able to see your custom head!
-
-  
-## **Item actions**
-![image](https://user-images.githubusercontent.com/74119488/229479125-e23f405d-760e-4348-973c-31efe34a4693.png)
-
-The item actions are now updated and they are much more `flexible` and allows you to execute `more than 1 action per click`!
-You can have a list of all possible actions in this screenshot.
-
-If you are still using the old format, i strongly advice to update them to that style, to avoid problems and increase the performance.
-BankPlus will **still accept** the old format but it will be a bit **slower** and may cause **problems**.
-
-Examples of actions:
-
-![image](https://user-images.githubusercontent.com/74119488/229480090-41a601ac-08cd-4644-bde9-c40e33340af3.png)
-![image](https://user-images.githubusercontent.com/74119488/229480129-d7af5aa1-830a-48f5-ad83-fbb1b0c84926.png)
-![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
-![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
-
-
-## **How to upgrade the actions to the new format?**
-
-If your old action looks like this:
-
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
-  
-  
-All you have to do is:
-
-- Rename `Action:` with `Actions:`
-
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
-
-
-- Get rid of all the lines under "Actions"
-
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/b5299796-91fe-4f15-a13c-41ae0e36e63c)
-
-- And now replace your action (in this example "Withdraw") with the new format style!
-  
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
-
-
-And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
-  
-## **Default bank file**
-```yml
+## Config guide
+Here you can see the full bank config updated with all explanations.
+```yaml
 # If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
 Title: "&a&lBANK"
 Lines: 5
@@ -93,6 +17,12 @@ Settings:
   # The permission needed to open the bank, remove
   # or put "" to make it accessible to everyone.
   Permission: "bankplus.use"
+
+  # Enable this setting to allow players to receive
+  # interest even if they cannot access the
+  # bank (useful with servers that access the bank
+  # only from the force command cmd)
+  Give-Interest-If-Not-Available: false
 
   # This is the item that will be showed up in the
   # banks-gui if the multiple-banks module is enabled.
@@ -273,8 +203,8 @@ Items:
       - ""
       - "&7Wait &a%bankplus_interest_cooldown% &7to get interest!"
       - "&7Expected money from the next interest: &a%bankplus_next_interest_formatted%"
-      - "&7Interest rate: &a%bankplus_interest_rate%"
-      - "&7Offline interest rate: &a%bankplus_offline_interest_rate%"
+      - "&7Interest rate: &a%bankplus_interest_rate%%"
+      - "&7Offline interest rate: &a%bankplus_offline_interest_rate%%"
       - ""
       - "&7&o(( %bankplus_withdraw_taxes% Withdraw Taxes. %bankplus_deposit_taxes% Deposit Taxes. ))"
     Glowing: true
@@ -299,18 +229,29 @@ Items:
     Slot: 32
     Displayname: "&8&l[&a&lUPGRADE &9&lBANK&8&l]"
     Lore:
-      - ""
-      - "&7Upgrade your bank to the next level!"
-      - ""
-      - "&7Level: &7%bankplus_level% &8-> &a%bankplus_next_level%"
-      - "&7Upgrade Cost: &a%bankplus_next_level_cost%"
-      - "&7Required Items: &b%bankplus_next_level_required_items%"
-      - ""
-      - "&bNew statistics:"
-      - " &8* &aCapacity: &f%bankplus_next_level_capacity%"
-      - " &8* &aInterest: &f%bankplus_next_level_interest_rate%"
-      - " &8* &aOffline interest: &f%bankplus_next_level_offline_interest_rate%"
-      - ""
+      Default:
+        - ""
+        - "&7Upgrade your bank to the next level!"
+        - ""
+        - "&7Level: &7%bankplus_level% &8-> &a%bankplus_next_level%"
+        - "&7Upgrade Cost: &a%bankplus_next_level_cost%"
+        - "&7Required Items: &b%bankplus_next_level_required_items%"
+        - ""
+        - "&bNew statistics:"
+        - " &8* &aCapacity: &f%bankplus_next_level_capacity%"
+        - " &8* &aInterest: &f%bankplus_next_level_interest_rate%"
+        - " &8* &aOffline interest: &f%bankplus_next_level_offline_interest_rate%"
+        - ""
+      3:
+        - ""
+        - "&2Your bank is maxed out!"
+        - ""
+        - "&bStatistics:"
+        - " &8* &aLevel: &b%bankplus_level%"
+        - " &8* &aCapacity: &f%bankplus_capacity%"
+        - " &8* &aInterest: &f%bankplus_interest_rate%"
+        - " &8* &aOffline interest: &f%bankplus_offline_interest_rate%"
+        - ""
     Glowing: true
     Actions:
       - "[UPGRADE]"
@@ -384,3 +325,70 @@ Items:
     Actions:
       - "[DEPOSIT] CUSTOM"
 ```
+
+  
+## **GUI Items**
+Path | Description
+------------ | ------------
+Material: "TYPE" | The type of the item placed in the GUI.
+CustomModelData: NUMBER | If your server is on 1.14.4 or higher, you can use the custom model data.
+Displayname: "Item Name" | The name of the item placed in the GUI.
+Slot: NUMBER | The slot where the item will be placed in the GUI.
+Lore: LIST OF STRINGS | The lore of the item, the lore can also be removed in case you don't want it.
+Glowing: BOOLEAN (true / false) | Set if the item will glow or not.
+
+  
+## **GUI Heads**
+From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
+
+`Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
+
+`Material: HEAD[playerName]` This will return the head of the player choosen between `[]`.
+
+`Material: HEAD-<textureValue>` You can use custom heads from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, click on it, and while scrolling down you will be able to see a part, called `Others`.
+In this part, you will need to copy the `Key-Value`, and put it like that: `"HEAD-<key>"`
+
+Once you did that, you're done! You will be able to see your custom head!
+
+  
+## **Item actions**
+![image](https://user-images.githubusercontent.com/74119488/229479125-e23f405d-760e-4348-973c-31efe34a4693.png)
+
+The item actions are now updated and they are much more `flexible` and allows you to execute `more than 1 action per click`!
+You can have a list of all possible actions in this screenshot.
+
+If you are still using the old format, i strongly advice to update them to that style, to avoid problems and increase the performance.
+BankPlus will **still accept** the old format but it will be a bit **slower** and may cause **problems**.
+
+Examples of actions:
+
+![image](https://user-images.githubusercontent.com/74119488/229480090-41a601ac-08cd-4644-bde9-c40e33340af3.png)
+![image](https://user-images.githubusercontent.com/74119488/229480129-d7af5aa1-830a-48f5-ad83-fbb1b0c84926.png)
+![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
+![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
+
+
+## **How to upgrade the actions to the new format?**
+
+If your old action looks like this:
+
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
+  
+  
+All you have to do is:
+
+- Rename `Action:` with `Actions:`
+
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
+
+
+- Get rid of all the lines under "Actions"
+
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/b5299796-91fe-4f15-a13c-41ae0e36e63c)
+
+- And now replace your action (in this example "Withdraw") with the new format style!
+  
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
+
+
+And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
