@@ -2,9 +2,9 @@
 
 `Support Formatting`: Means that the placeholder will return a number, and you can choose a format (not all numbers are formattable), for example: __%bankplus_capacity_formatted%__ / __%bankplus_capacity_formatted_long%__ / __%bankplus_balance_formatted%__
 
-`Support Specify BankName`: Means that you can choose the target bank from where taking the informations, example: __%bankplus_capacity{Bank2}%__
+`Support Bank Target`: Means that you can choose the target bank from where taking the informations, example: __%bankplus_capacity{Bank2}%__
 
-Identifier | Support Formatting | Support Specify BankName | Description
+Identifier | Support Formatting | Support Bank Target| Description
 ------------- | ------------- | ------------- | -------------
 %bankplus_balance% | yes | yes | Returns the bank balance of the player.
 %bankplus_banktop_money_{num}% | no | no | Returns the money of the player in the selected position of the banktop. (config.yml to format)
