@@ -1,5 +1,4 @@
-Here you can see the full bank config updated with all explanations.
->> [Default bank file (Complete and Updated)](https://github.com/Pulsih/BankPlus/blob/main/src/main/resources/banks/bankplus_main_gui_base_file.yml)
+> [Default bank file (Complete and Updated)](https://github.com/Pulsih/BankPlus/blob/main/src/main/resources/banks/bankplus_main_gui_base_file.yml)
 
 
 ```yaml
