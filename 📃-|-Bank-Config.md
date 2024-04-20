@@ -2,6 +2,7 @@
 
 > [!TIP]
 > You can create as many banks as you want to create a multiple bank system.
+>
 > To do that just clone the default bank file and change it's name to what you prefer.
 
 ## Bank GUI Configuration
