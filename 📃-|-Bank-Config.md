@@ -2,6 +2,18 @@
 
 # Bank config configuration
 
+```yaml
+# If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
+Title: "&a&lBANK" <*>
+Lines: 5
+Update-Delay: 10 #In ticks, put 0 to disable
+Filler:
+  Enabled: true
+  Material: "WHITE_STAINED_GLASS_PANE"
+  Glowing: false
+```
+_**`<*>` means that the config must contains that path.**_
+
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
