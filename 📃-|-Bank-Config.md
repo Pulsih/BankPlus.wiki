@@ -157,14 +157,47 @@ The bank levels are a way to bring players **bank upgrades**, they can change **
 <details>
   <summary>Show explaination</summary>
 
-- `Cost` | _The permission that a player needs to have to access this bank (With /bank or /bank open)_
-- `Give-Interest-If-Not-Available` | _Normally, if a player can't access a bank, it also won't receive interest from it, enabling this option will make the player receive interest from a bank even if he can't access it._
-- `BanksGuiItem.Available` | _This is the item shown in the multiple banks GUI when that bank is accessible by the player._
-- `BanksGuiItem.Unavailable` | _This is the item shown in the multiple banks GUI when that bank is not accessible by the player._
+- `Cost` | _The money required for that bank level._
+- `Required-Items` | _The items needed for that bank level (You can also remove that to not require any items)._
+- `Remove-Required-Items` | _Choose if removing the required items when upgrading or not._
+- `Capacity` | _The new capacity of the bank for that level (If not specified, will use the one set in the config.yml)._
+- `Interest` | _The new interest of the bank for that level (If not specified, will use the one set in the config.yml)._
+- `Offline-Interest` | _The new offline interest of the bank for that level (If not specified, will use the one set in the config.yml)._
 
 </details>
 
-## **GUI Heads**
+## GUI Items
+```yaml
+Items:
+  # You can add as many items as you want.
+  WithdrawButton1:
+    Material: "EMERALD"
+    Amount: 1
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &f500$"
+    Slot: 11
+    # You can edit the custom
+    # model data of an item.
+    #
+    # Working only on 1.14.4+
+    #CustomModelData: 10
+    Lore:
+      - ""
+      - "&7Withdraw &a500$ &7from your bank."
+      - "&8Taxes with 500$: &f%bankplus_calculate_withdraw_taxes_number_500%"
+      - ""
+    Glowing: true
+    Actions:
+      # Action list:
+      # * The amount can be a number, a % or "CUSTOM"
+      # - [WITHDRAW] <amount>
+      # - [DEPOSIT] <amount>
+      # - [UPGRADE] ( As the name says, is a shortcut for the command /bank upgrade )
+      # - [PLAYER] <chat> ( Force the player to chat, it can also be a command. )
+      # - [CONSOLE] <command> ( Without "/"! | Execute a console command. )
+      # - [MESSAGE] <message> ( Send a message to the player. )
+      - "[WITHDRAW] 500"
+```
+
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
 `Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
