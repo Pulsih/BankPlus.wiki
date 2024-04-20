@@ -11,7 +11,9 @@ Filler:
   Material: "WHITE_STAINED_GLASS_PANE"
   Glowing: false
 ```
-`<*>` _means that the config must contains that path._
+
+> [!NOTE]
+> <*> _means that the config must contains that path._
 
 These are the first settings for the GUI bank. If you are not using the GUI module, these settings will simply be skipped.
 
