@@ -241,7 +241,7 @@ All you have to do is:
 And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
 
 # Extra Features
-The GUI items have **2 more extra features** to increase the customization even more.
+The GUI items have **3 more extra features** to increase the customization even more.
 
 ### 1. Head Material
 From the version **2.0**, you can now use custom heads as item material, you will be able to use **3 different methods**:
@@ -306,3 +306,18 @@ This lore **changes** based on the **player bank level**: **Default** is the lor
 In this default example, the player will always see the Default lore, till he reach level **3** with the bank.
 
 You can use this trick with all the other items.
+
+
+### 3. Multiple Item Slots
+If you want to **place** an item in **more slots at the same time**, without having to copy and paste it in the config, you can use this useful trick.
+
+In the **Slot** field, instead of specifying just a number (example: **Slot: 2**) you can use this format:
+
+```yaml
+Slot:
+  - 1
+  - 2
+  - 3
+```
+
+And the item will be cloned on all 3 slots.
