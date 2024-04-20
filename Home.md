@@ -3,4 +3,5 @@
 Use the navigator at your right to find the topic that you were looking for.
 
 Still need help?
+
 [![image](https://github.com/Pulsih/BankPlus/assets/74119488/ff0f7326-5bcc-4cc5-91b5-9f06032d9178)](https://discord.gg/XMtFZvwXZG)
