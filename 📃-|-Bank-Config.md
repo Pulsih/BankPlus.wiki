@@ -259,7 +259,7 @@ From the version **2.0**, you can now use custom heads as item material, you wil
 ***
 
 ### 2. Item Lore Based on Level
-If you noticed this particular GUI item:
+If you saw this particular GUI item in the config:
 <details>
   <summary>Upgrade Item</summary>
 
