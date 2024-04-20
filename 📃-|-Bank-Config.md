@@ -214,34 +214,6 @@ The GUI items are the items **shown in the inventory** when opening the bank, yo
 
 </details>
 
-From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
-
-`Material: HEAD-%PLAYER%` This will return the head of the player that is opening the GUI.
-
-`Material: HEAD[playerName]` This will return the head of the player choosen between `[]`.
-
-`Material: HEAD-<textureValue>` You can use custom heads from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, click on it, and while scrolling down you will be able to see a part, called `Others`.
-In this part, you will need to copy the `Key-Value`, and put it like that: `"HEAD-<key>"`
-
-Once you did that, you're done! You will be able to see your custom head!
-
-  
-## **Item actions**
-![image](https://user-images.githubusercontent.com/74119488/229479125-e23f405d-760e-4348-973c-31efe34a4693.png)
-
-The item actions are now updated and they are much more `flexible` and allows you to execute `more than 1 action per click`!
-You can have a list of all possible actions in this screenshot.
-
-If you are still using the old format, i strongly advice to update them to that style, to avoid problems and increase the performance.
-BankPlus will **still accept** the old format but it will be a bit **slower** and may cause **problems**.
-
-Examples of actions:
-
-![image](https://user-images.githubusercontent.com/74119488/229480090-41a601ac-08cd-4644-bde9-c40e33340af3.png)
-![image](https://user-images.githubusercontent.com/74119488/229480129-d7af5aa1-830a-48f5-ad83-fbb1b0c84926.png)
-![image](https://user-images.githubusercontent.com/74119488/229480187-18d2371c-c995-40cd-8fec-0b70e034ae76.png)
-![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
-
 
 # **How to upgrade the actions to the new format?**
 
@@ -268,4 +240,18 @@ All you have to do is:
 
 And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
 
-## Extra Features
+# Extra Features
+The GUI items have **2 more extra features** to increase the customization even more.
+
+### 1. Head Material
+From the version **2.0**, you can now use custom heads as item material, you will be able to use **3 different methods**:
+
+1. `Material: HEAD-%PLAYER%` | _Shows the head of the player that is opening the bank._
+2. `Material: HEAD[playerName]` | _Shows the head of the player "playerName" (Needs to be specified between [])._
+3. `Material: HEAD-<textureValue>` | _Showsh the head of the selected textureValue._
+
+> [!NOTE]
+> What is a textureValue?
+>
+> You can find texture values from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, select it, scroll down till you see a field called **For Developers:**, search the field **Value**, copy and paste it between <>.
+> ![image](https://github.com/Pulsih/BankPlus/assets/74119488/8e32d334-4b50-4292-bd0b-0af0e58d3bba)
