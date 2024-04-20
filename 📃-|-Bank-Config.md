@@ -4,7 +4,7 @@
 > Check also the [extra features](https://github.com/Pulsih/BankPlus/wiki/%F0%9F%93%83-%7C-Bank-Config#extra-features) section to use the full potential of bankplus's bank configuration.
 
 
-## Bank GUI Configuration
+# Bank GUI Configuration
 ```yaml
 # If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
 Title: "&a&lBANK" <*>
@@ -33,7 +33,7 @@ These are the first settings for the GUI bank. If you are not using the GUI modu
 
 </details>
 
-## Bank Settings
+# Bank Settings
 ```yaml
 # If the settings are not specified and the multiple
 # bank module is enabled, the plugin will use the
@@ -99,7 +99,7 @@ The settings of the bank allows you to **easily manage** who can access the bank
 </details>
 
 
-## Bank Levels
+# Bank Levels
 ```yaml
 # These are the bank levels, you can upgrade a bank
 # by running the command /bank upgrade <bank> or by
@@ -166,7 +166,7 @@ The bank levels are a way to bring players **bank upgrades**, they can change **
 
 </details>
 
-## GUI Items
+# GUI Items
 ```yaml
 Items:
   # You can add as many items as you want.
