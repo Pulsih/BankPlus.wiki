@@ -255,3 +255,54 @@ From the version **2.0**, you can now use custom heads as item material, you wil
 >
 > You can find texture values from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, select it, scroll down till you see a field called **For Developers:**, search the field **Value**, copy and paste it between <>.
 > ![image](https://github.com/Pulsih/BankPlus/assets/74119488/8e32d334-4b50-4292-bd0b-0af0e58d3bba)
+
+
+### 2. Item Lore Based on Level
+If you noticed this particular GUI item:
+<details>
+  <summary>Upgrade Item</summary>
+
+```yaml
+Upgrade:
+    Material: "DIAMOND"
+    Amount: 1
+    Slot: 32
+    Displayname: "&8&l[&a&lUPGRADE &9&lBANK&8&l]"
+    Lore:
+      Default:
+        - ""
+        - "&7Upgrade your bank to the next level!"
+        - ""
+        - "&7Level: &7%bankplus_level% &8-> &a%bankplus_next_level%"
+        - "&7Upgrade Cost: &a%bankplus_next_level_cost%"
+        - "&7Required Items: &b%bankplus_next_level_required_items%"
+        - ""
+        - "&bNew statistics:"
+        - " &8* &aCapacity: &f%bankplus_next_level_capacity%"
+        - " &8* &aInterest: &f%bankplus_next_level_interest_rate%"
+        - " &8* &aOffline interest: &f%bankplus_next_level_offline_interest_rate%"
+        - ""
+      3:
+        - ""
+        - "&2Your bank is maxed out!"
+        - ""
+        - "&bStatistics:"
+        - " &8* &aLevel: &b%bankplus_level%"
+        - " &8* &aCapacity: &f%bankplus_capacity%"
+        - " &8* &aInterest: &f%bankplus_interest_rate%"
+        - " &8* &aOffline interest: &f%bankplus_offline_interest_rate%"
+        - ""
+    Glowing: true
+    Actions:
+      - "[UPGRADE]"
+```
+
+</details>
+
+You will have noticed that the Lore use a different format unlike the other items.
+
+This lore **changes** based on the **player bank level**: **Default** is the lore displayed by default **if no other levels are specified**.
+
+In this default example, the player will always see the Default lore, till he reach level **3** with the bank.
+
+You can use this trick with all the other items.
