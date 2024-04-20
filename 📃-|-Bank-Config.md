@@ -1,7 +1,6 @@
 > [Default bank file (Complete and Updated)](https://github.com/Pulsih/BankPlus/blob/main/src/main/resources/banks/bankplus_main_gui_base_file.yml)
 
-# Bank Gui configuration
-
+## Bank GUI Configuration
 ```yaml
 # If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
 Title: "&a&lBANK" <*>
@@ -22,6 +21,9 @@ These are the first settings for the GUI bank. If you are not using the GUI modu
 - `Filler.Enabled` | _Enable or not the filler feature (Automatically fill the empty slots in the GUI)._
 - `Filler.Material` | _The material of the filler item._
 - `Filler.Glowing` | _Make all the filler items glowing._
+
+
+## Bank Settings
 
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
