@@ -28,6 +28,67 @@ These are the first settings for the GUI bank. If you are not using the GUI modu
 </details>
 
 ## Bank Settings
+```yaml
+# If the settings are not specified and the multiple
+# bank module is enabled, the plugin will use the
+# default item format to show the bank.
+Settings:
+  # The permission needed to open the bank, remove
+  # or put "" to make it accessible to everyone.
+  Permission: "bankplus.use"
+
+  # Enable this setting to allow players to receive
+  # interest even if they cannot access the
+  # bank (useful with servers that access the bank
+  # only from the force command cmd)
+  Give-Interest-If-Not-Available: false
+
+  # This is the item that will be showed up in the
+  # banks-gui if the multiple-banks module is enabled.
+  #
+  # You can also use heads and placeholders.
+  BanksGuiItem:
+    # The item showed in the banks gui
+    # if this bank is available.
+    Available:
+      Material: "CHEST"
+      Displayname: "&a&lBANK"
+      Lore:
+        - "&aYour main bank :)"
+        - ""
+        - "&7Bank capacity: &a%bankplus_capacity{bank}%"
+        - "&7Bank level: &a%bankplus_level{bank}%"
+        - "&7Bank money: &a%bankplus_balance_formatted{bank}%"
+        - ""
+        - "&aAvailable: &2YES"
+      Glowing: true
+
+    # The item showed in the banks gui
+    # if this bank is unavailable.
+    Unavailable:
+      Material: "CHEST"
+      Displayname: "&a&lBANK"
+      Lore:
+        - "&aYour main bank :)"
+        - ""
+        - "&7Bank capacity: &a%bankplus_capacity{bank}%"
+        - "&7Bank level: &a%bankplus_level{bank}%"
+        - "&7Bank money: &a%bankplus_balance_formatted{bank}%"
+        - ""
+        - "&aAvailable: &cNO"
+        - "&aNeeded permission: &bbankplus.use"
+      Glowing: true
+```
+
+The settings of the bank allows you to **easily manage** who can access the bank, using the **access permission** and **changing the style** of the item shown in the multiple banks GUI (If enabling the multiple-banks feature in `multiple-banks.yml`)
+
+<details>
+  <summary>Show explaination</summary>
+
+- `Permission` | _The permission that a player needs to have to access this bank (With /bank or /bank open)_
+
+</details>
+
 
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
