@@ -14,6 +14,14 @@ Filler:
 ```
 _**`<*>` means that the config must contains that path.**_
 
+These are the first settings for the GUI bank.
+
+If you are not using the GUI module, these settings will simply be skipped.
+
+- **Title** -> _The title displayed when opening the GUI._
+- **Lines** | _How many lines should the inventory have._
+
+
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
