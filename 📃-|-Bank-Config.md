@@ -22,7 +22,7 @@ Filler:
 These are the first settings for the GUI bank. If you are not using the GUI module, these settings will simply be skipped.
 
 <details>
-  <summary>Show explaination</summary>
+  <summary>Show explanation</summary>
 
 - `Title` | _The title displayed when opening the GUI._
 - `Lines` | _How many lines should the inventory have._
@@ -89,7 +89,7 @@ Settings:
 The settings of the bank allows you to **easily manage** who can access the bank, using the **access permission** and **changing the style** of the item shown in the multiple banks GUI (If enabling the multiple-banks feature in `multiple-banks.yml`)
 
 <details>
-  <summary>Show explaination</summary>
+  <summary>Show explanation</summary>
 
 - `Permission` | _The permission that a player needs to have to access this bank (With /bank or /bank open)_
 - `Give-Interest-If-Not-Available` | _Normally, if a player can't access a bank, it also won't receive interest from it, enabling this option will make the player receive interest from a bank even if he can't access it._
@@ -155,7 +155,7 @@ The bank levels are a way to bring players **bank upgrades**, they can change **
 > To create new levels, copy and paste an already existing level and rename it to an higher level number, the levels don't necessarily have to be in order, but you must not have gaps between levels (example, level 3 and 5 but missing 4).
 
 <details>
-  <summary>Show explaination</summary>
+  <summary>Show explanation</summary>
 
 - `Cost` | _The money required for that bank level._
 - `Required-Items` | _The items needed for that bank level (You can also remove that to not require any items)._
@@ -171,9 +171,9 @@ The bank levels are a way to bring players **bank upgrades**, they can change **
 Items:
   # You can add as many items as you want.
   WithdrawButton1:
-    Material: "EMERALD"
+    Material: "EMERALD" 
     Amount: 1
-    Displayname: "&8&l[&a&lWITHDRAW&8&l] &f500$"
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &f500$" <*>
     Slot: 11
     # You can edit the custom
     # model data of an item.
@@ -197,6 +197,22 @@ Items:
       # - [MESSAGE] <message> ( Send a message to the player. )
       - "[WITHDRAW] 500"
 ```
+
+The GUI items are the items **shown in the inventory** when opening the bank, you can customize them with a lot of possible configurations.
+
+<details>
+  <summary>Show explanation</summary>
+
+- `Material` | _The material of the item._
+- `Amount` | _The item amount in that slot._
+- `Displayname` | _The displayname of the item_
+- `Slot` | _The slot of the inventory where the item will be placed._
+- `CustomModelData` | _Apply the selected custom model data to the item._
+- `Lore` | _The lore of the item._
+- `Glowing` | _Choose if making the item glow or not._
+- `Actions` | _The actions list to run when the player clicks on the item (There is no limit to the actions)._
+
+</details>
 
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
@@ -227,7 +243,7 @@ Examples of actions:
 ![image](https://user-images.githubusercontent.com/74119488/229480222-f1444634-4f7f-4d34-9029-10e629546a6f.png)
 
 
-## **How to upgrade the actions to the new format?**
+# **How to upgrade the actions to the new format?**
 
 If your old action looks like this:
 
