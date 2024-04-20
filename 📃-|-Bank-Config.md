@@ -117,7 +117,7 @@ Levels:
   2:
     # The cost that a player will need to
     # pay to upgrade the bank to level 2.
-    Cost: "5000"
+    Cost: "5000" <*>
 
     # You can put "" or remove this to not require any item.
     # Specify what items a player needs to have to upgrade to the level 2.
@@ -141,7 +141,7 @@ Levels:
     # section is enabled in the config.yml, otherwise it will use the normal interest.
     Offline-Interest: "5%"
   3:
-    Cost: "10000"
+    Cost: "10000" <*>
     Required-Items: "DIAMOND-4,EMERALD-2"
     Remove-Required-Items: true
     Capacity: "200000"
@@ -149,6 +149,20 @@ Levels:
     Offline-Interest: "10%"
 ```
 
+The bank levels are a way to bring players **bank upgrades**, they can change **interest rate** and **bank capacity** based on the bank level of the player.
+
+> [!TIP]
+> To create new levels, copy and paste an already existing level and rename it to an higher level number, the levels don't necessarily have to be in order, but you must not have gaps between levels (example, level 3 and 5 but missing 4).
+
+<details>
+  <summary>Show explaination</summary>
+
+- `Cost` | _The permission that a player needs to have to access this bank (With /bank or /bank open)_
+- `Give-Interest-If-Not-Available` | _Normally, if a player can't access a bank, it also won't receive interest from it, enabling this option will make the player receive interest from a bank even if he can't access it._
+- `BanksGuiItem.Available` | _This is the item shown in the multiple banks GUI when that bank is accessible by the player._
+- `BanksGuiItem.Unavailable` | _This is the item shown in the multiple banks GUI when that bank is not accessible by the player._
+
+</details>
 
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
