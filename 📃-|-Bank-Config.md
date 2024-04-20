@@ -88,6 +88,9 @@ The settings of the bank allows you to **easily manage** who can access the bank
   <summary>Show explaination</summary>
 
 - `Permission` | _The permission that a player needs to have to access this bank (With /bank or /bank open)_
+- `Give-Interest-If-Not-Available` | _Normally, if a player can't access a bank, it also won't receive interest from it, enabling this option will make the player receive interest from a bank even if he can't access it._
+- `BanksGuiItem.Available` | _This is the item shown in the multiple banks GUI when that bank is accessible by the player._
+- `BanksGuiItem.Unavailable` | _This is the item shown in the multiple banks GUI when that bank is not accessible by the player._
 
 </details>
 
