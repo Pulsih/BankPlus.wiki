@@ -99,6 +99,57 @@ The settings of the bank allows you to **easily manage** who can access the bank
 </details>
 
 
+## Bank Levels
+```yaml
+# These are the bank levels, you can upgrade a bank
+# by running the command /bank upgrade <bank> or by
+# using the action in the gui "Upgrade".
+#
+# If the levels section isn't specified, the bank will
+# have no upgrades and will use the default values set
+# in the config.yml
+Levels:
+  # This must be a number an indicates the bank level.
+  1: # 1 Is the default level, it can't be lower than 1.
+    Capacity: "50000"
+    Interest: "5%"
+    Offline-Interest: "2%"
+  2:
+    # The cost that a player will need to
+    # pay to upgrade the bank to level 2.
+    Cost: "5000"
+
+    # You can put "" or remove this to not require any item.
+    # Specify what items a player needs to have to upgrade to the level 2.
+    # Format: ITEM_NAME-AMOUNT
+    # You can also use "," to specify more items, check the 3* upgrade for an example.
+    Required-Items: "DIAMOND-2"
+
+    # Put false or remove this to not remove any item.
+    # Choose if removing or not the required items in the player inventory.
+    Remove-Required-Items: true
+
+    # If the capacity is not specified, the bank will
+    # have the default capacity set in the config.yml
+    Capacity: "100000"
+
+    # If the interest is not specified, the bank will
+    # use the default interest rate from the config.yml
+    Interest: "10%"
+
+    # This offline interest will only work if the 'Different-Offline-Rate'
+    # section is enabled in the config.yml, otherwise it will use the normal interest.
+    Offline-Interest: "5%"
+  3:
+    Cost: "10000"
+    Required-Items: "DIAMOND-4,EMERALD-2"
+    Remove-Required-Items: true
+    Capacity: "200000"
+    Interest: "20%"
+    Offline-Interest: "10%"
+```
+
+
 ## **GUI Heads**
 From the version `2.0`, you can now use Custom-Heads on the GUI of the Bank, these are the methods:
 
