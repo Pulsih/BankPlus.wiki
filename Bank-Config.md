@@ -1,5 +1,12 @@
-## Config guide
 Here you can see the full bank config updated with all explanations.
+<details>
+  <summary>Spoiler warning</summary>
+  
+  Spoiler text. Note that it's important to have a space after the summary tag. You should be able to write any markdown you want inside the `<details>` tag... just make sure you close `<details>` afterward.
+  
+  ```javascript
+  console.log("I'm a code block!");
+</details>
 ```yaml
 # If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
 Title: "&a&lBANK" # You can use color codes or HEX, it must be not null.
