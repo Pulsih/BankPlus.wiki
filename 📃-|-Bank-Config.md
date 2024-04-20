@@ -15,13 +15,15 @@ Filler:
 
 These are the first settings for the GUI bank. If you are not using the GUI module, these settings will simply be skipped.
 
+<details>
+<summary>Show Explaination</summary>
 - `Title` | _The title displayed when opening the GUI._
 - `Lines` | _How many lines should the inventory have._
 - `Update-Delay` | _The refresh rate of the items in the GUI in ticks (20 ticks = 1 second), you can put 0 to disable this feature._
 - `Filler.Enabled` | _Enable or not the filler feature (Automatically fill the empty slots in the GUI)._
 - `Filler.Material` | _The material of the filler item._
 - `Filler.Glowing` | _Make all the filler items glowing._
-
+</details>
 
 ## Bank Settings
 
