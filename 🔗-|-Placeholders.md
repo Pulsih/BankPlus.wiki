@@ -2,9 +2,9 @@
 > In order to use these placeholders you MUST download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or they won't work!
 
 > [!NOTE]
-> `Support Formatting`: Means that the placeholder will return a number, and you can choose a format. (example: %bankplus_capacity_formatted/formatted_long/long%)
+> `Support Formatting`: Means that the placeholder will return a number, and you can choose a format. (example: _%bankplus_capacity_formatted/formatted_long/long%_)
 >
->`Support Bank-Target`: Means that you can choose the target bank from where taking the informations. (example: %bankplus_capacity{Bank2}%)
+>`Support Bank-Target`: Means that you can choose the target bank from where taking the informations. (example: _%bankplus_capacity{Bank2}%_)
 
 Identifier | Support Formatting | Support Bank-Target| Description
 ------------- | ------------- | ------------- | -------------
