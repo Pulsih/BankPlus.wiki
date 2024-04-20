@@ -1,7 +1,7 @@
 Here you have a list of all player permissions.
 
 > [!NOTE]
-> For command permissions click [here](https://github.com/Pulsih/BankPlus/wiki/Commands)!):
+> This page does not contains command permissions, to visualize them click [here](https://github.com/Pulsih/BankPlus/wiki/Commands).
 
 Permission | Description
 ------------- | -------------
