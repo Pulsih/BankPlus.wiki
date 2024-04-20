@@ -18,7 +18,7 @@ These are the first settings for the GUI bank.
 
 If you are not using the GUI module, these settings will simply be skipped.
 
-- **Title** -> _The title displayed when opening the GUI._
+- `Title` | _The title displayed when opening the GUI._
 - **Lines** | _How many lines should the inventory have._
 
 
