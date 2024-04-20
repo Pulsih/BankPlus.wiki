@@ -12,7 +12,7 @@ Filler:
   Material: "WHITE_STAINED_GLASS_PANE"
   Glowing: false
 ```
-_**`<*>` means that the config must contains that path.**_
+`<*>` _means that the config must contains that path._
 
 These are the first settings for the GUI bank. If you are not using the GUI module, these settings will simply be skipped.
 
