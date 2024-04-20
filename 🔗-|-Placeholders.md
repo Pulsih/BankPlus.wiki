@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> In order to use these placeholders you MUST download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or they won't work!
+> In order to use these placeholders you MUST download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), otherwise they won't be displayed.
 
 > [!NOTE]
 > `Support Formatting`: Means that the placeholder will return a number, and you can choose a format. (example: _%bankplus_capacity_formatted/formatted_long/long%_)
