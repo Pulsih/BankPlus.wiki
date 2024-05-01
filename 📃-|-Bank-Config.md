@@ -140,6 +140,9 @@ Levels:
     # This offline interest will only work if the 'Different-Offline-Rate'
     # section is enabled in the config.yml, otherwise it will use the normal interest.
     Offline-Interest: "5%"
+
+    # The max amount that a player can receive in interest.
+    # Max-Interest-Amount: 10000
   3:
     Cost: "10000" <*>
     Required-Items: "DIAMOND-4,EMERALD-2"
@@ -163,6 +166,7 @@ The bank levels are a way to bring players **bank upgrades**, they can change **
 - `Capacity` | _The new capacity of the bank for that level (If not specified, will use the one set in the config.yml)._
 - `Interest` | _The new interest of the bank for that level (If not specified, will use the one set in the config.yml)._
 - `Offline-Interest` | _The new offline interest of the bank for that level (If not specified, will use the one set in the config.yml)._
+- `Max-Interest-Amount` | _The max amount that a player can receive in online/offline interest (If not specified, will use the one set in the config.yml)._
 
 </details>
 
