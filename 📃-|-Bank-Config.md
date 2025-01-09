@@ -200,6 +200,8 @@ Items:
       # - [CONSOLE] <command> ( Without "/"! | Execute a console command. )
       # - [MESSAGE] <message> ( Send a message to the player. )
       - "[WITHDRAW] 500"
+    ItemFlags:
+      - "HIDE_ENCHANTS"
 ```
 
 The GUI items are the items **shown in the inventory** when opening the bank, you can customize them with a lot of possible configurations.
@@ -215,7 +217,7 @@ The GUI items are the items **shown in the inventory** when opening the bank, yo
 - `Lore` | _The lore of the item._
 - `Glowing` | _Choose if making the item glow or not._
 - `Actions` | _The actions list to run when the player clicks on the item (There is no limit to the actions)._
-
+- `ItemFlags` | _The item flags to add to the item._
 </details>
 
 
