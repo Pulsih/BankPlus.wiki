@@ -3,7 +3,363 @@
 >
 > Check also the [extra features](https://github.com/Pulsih/BankPlus/wiki/%F0%9F%93%83-%7C-Bank-Config#extra-features) section to use the full potential of bankplus's bank configuration.
 
-**Bankplus's main bank file is self-explanatory, here you can find few little advices.**
+<details>
+  <summary>Main Bank Config</summary>
+
+```yaml
+# If you want to know more about bank guis: https://github.com/Pulsih/BankPlus/wiki/Bank-Config
+Title: "&a&lBANK" # The bank title.
+Lines: 5 # The lines of the gui (Min: 1, Max: 6)
+Update-Delay: 10 # The delay before updating the gui lore, in ticks. (20 ticks = 1 second)
+Filler: # Option to fill the empty slots in the gui easily.
+  Enabled: true
+  Material: "WHITE_STAINED_GLASS_PANE"
+  Glowing: false
+
+# If the settings are not specified and the multiple
+# bank module is enabled, the plugin will use the
+# default item format to show the bank.
+Settings:
+  # The permission needed to open the bank, remove
+  # or put "" to make it accessible to everyone.
+  Permission: "bankplus.use"
+
+  # Enable this setting to allow players to receive
+  # interest even if they cannot access the
+  # bank (useful with servers that access the bank
+  # only from the force command cmd)
+  Give-Interest-If-Not-Available: false
+
+  # This is the item that will be showed up in the
+  # banks-gui if the multiple-banks module is enabled.
+  #
+  # You can also use heads and placeholders.
+  BanksGuiItem:
+    # The item showed in the banks gui if this bank is available.
+    Available: # It works exactly the same as the configuration of items in the "Items" section.
+      Material: "CHEST"
+      Displayname: "&a&lBANK"
+      Lore:
+        - "&aYour main bank :)"
+        - ""
+        - "&7Bank capacity: &a%bankplus_capacity{bank}%"
+        - "&7Bank level: &a%bankplus_level{bank}%"
+        - "&7Bank money: &a%bankplus_balance_formatted{bank}%"
+        - ""
+        - "&aAvailable: &2YES"
+      Glowing: true
+
+    # The item showed in the banks gui if this bank is unavailable.
+    Unavailable:
+      Material: "CHEST"
+      Displayname: "&a&lBANK"
+      Lore:
+        - "&aYour main bank :)"
+        - ""
+        - "&7Bank capacity: &a%bankplus_capacity{bank}%"
+        - "&7Bank level: &a%bankplus_level{bank}%"
+        - "&7Bank money: &a%bankplus_balance_formatted{bank}%"
+        - ""
+        - "&aAvailable: &cNO"
+        - "&aNeeded permission: &bbankplus.use"
+      Glowing: true
+
+# These are the bank levels, you can upgrade a bank
+# by running the command /bank upgrade <bank> or by
+# using the action in the gui "Upgrade".
+#
+# If the levels section isn't specified, the bank will
+# have no upgrades and will use the default values set
+# in the config.yml
+Levels:
+  # This must be a number an indicates the bank level.
+  1: # 1 Is the default level, it can't be lower than 1.
+    Capacity: "50000"
+    Interest: "5%"
+    Offline-Interest: "2%"
+  2:
+    # The cost that a player will need to
+    # pay to upgrade the bank to level 2.
+    Cost: "5000"
+
+    # You can put "" or remove this to not require any item.
+    # Specify what items a player needs to have to upgrade to the level 2.
+    # Format: ITEM_NAME-AMOUNT
+    # You can also use "," to specify more items, check the 3* upgrade for an example.
+    Required-Items: "DIAMOND-2,EMERALD-2"
+
+    # Put false or remove this to not remove any item.
+    # Choose if removing or not the required items in the player inventory.
+    Remove-Required-Items: true
+
+    # If the capacity is not specified, the bank will
+    # have the default capacity set in the config.yml
+    Capacity: "100000"
+
+    # The bank interest % at this level.
+    # If the interest is not specified, the bank will
+    # use the default interest rate from the config.yml
+    Interest: "10%"
+
+    # This offline interest will only work if the 'Different-Offline-Rate'
+    # section is enabled in the config.yml, otherwise it will use the normal interest.
+    Offline-Interest: "5%"
+
+    # The max amount that a player can receive in interest.
+    # Max-Interest-Amount: 10000
+
+    # The bank AFK interest % at this level.
+    # If the AFK interest is not specified, the bank will
+    # use the default AFK interest rate from the config.yml
+    # AFK-Interest: 10000
+  3:
+    Cost: "10000"
+    Required-Items: # This works exactly the same as the items in "Items" section.
+      # "Special Diamond" and "Special Emerald" are just example
+      # items to show that you can use custom required items.
+      #
+      # By doing that, you will be able to upgrade the bank only if
+      # the item has the same properties of the one specified here.
+      CustomDiamond:
+        Material: "DIAMOND"
+        Amount: 4
+        Displayname: "&6Special Diamond"
+        Lore:
+          - "&7A diamond uniquely used to upgrade your bank."
+      CustomEmerald:
+        Material: "EMERALD"
+        Amount: 2
+        Displayname: "&2Special Emerald"
+        Lore:
+          - "&7An emerald uniquely used to upgrade your bank."
+        Glowing: true
+    Remove-Required-Items: true
+    Capacity: "200000"
+    Interest: "20%"
+    Offline-Interest: "10%"
+
+Items:
+  # You can add as many items as you want.
+  WithdrawButton1:
+    Material: "EMERALD"
+    Amount: 1
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &f500$"
+    Slot: 11
+    # You can edit the custom
+    # model data of an item.
+    #
+    # Working only on 1.14.4+
+    #CustomModelData: 10
+    Lore:
+      - ""
+      - "&7Withdraw &a500$ &7from your bank."
+      - "&8Taxes with 500$: &f%bankplus_calculate_withdraw_taxes_number_500%"
+      - ""
+    Glowing: true
+    Actions:
+      # Action list:
+      # * The amount can be a number, a % or "CUSTOM"
+      # - [WITHDRAW] <amount>
+      # - [DEPOSIT] <amount>
+      # - [UPGRADE] ( As the name says, is a shortcut for the command /bank upgrade )
+      # - [PLAYER] <chat> ( Force the player to chat, it can also be a command. )
+      # - [CONSOLE] <command> ( Without "/"! | Execute a console command. )
+      # - [MESSAGE] <message> ( Send a message to the player. )
+      - "[WITHDRAW] 500"
+
+  WithdrawButton2:
+    Material: "EMERALD"
+    Amount: 1
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &f25%"
+    Slot: 12
+    Lore:
+      - ""
+      - "&7Withdraw &a25% &7of the money from your bank."
+      - "&8Taxes with 25%: &f%bankplus_calculate_withdraw_taxes_percentage_25%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[WITHDRAW] 25%"
+
+  WithdrawButton3:
+    Material: "EMERALD"
+    Amount: 1
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &f50%"
+    Slot: 21
+    Lore:
+      - ""
+      - "&7Withdraw &a50% &7of the money from your bank."
+      - "&8Taxes with 50%: &f%bankplus_calculate_withdraw_taxes_percentage_50%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[WITHDRAW] 50%"
+
+  WithdrawButton4:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 20
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &fALL"
+    Lore:
+      - ""
+      - "&7Withdraw &aall &7your money from your bank."
+      - "&8Taxes with all money: &f%bankplus_calculate_withdraw_taxes_percentage_100%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[WITHDRAW] 100%"
+
+  WithdrawButton5:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 30
+    Displayname: "&8&l[&a&lWITHDRAW&8&l] &fCUSTOM"
+    Lore:
+      - ""
+      - "&7Withdraw a &acustom &7amount from your bank &a&nthrough chat&7."
+      - ""
+    Glowing: true
+    Actions:
+      - "[WITHDRAW] CUSTOM"
+
+  Personal-Info:
+    Material: "HEAD-%PLAYER%"
+    Displayname: "&8&l* &a&lPERSONAL"
+    Slot: 14
+    Lore:
+      - ""
+      - "&7Account Name: &a%player_name%"
+      - "&7Balance: &a%bankplus_balance_formatted%"
+      - "&7Capacity: &a%bankplus_capacity_formatted%"
+      - ""
+      - "&7Wait &a%bankplus_interest_cooldown% &7to get interest!"
+      - "&7Expected money from the next interest: &a%bankplus_next_interest_formatted%"
+      - "&7Interest rate: &a%bankplus_interest_rate%%"
+      - "&7Offline interest rate: &a%bankplus_offline_interest_rate%%"
+      - ""
+      - "&7&o(( %bankplus_withdraw_taxes% Withdraw Taxes. %bankplus_deposit_taxes% Deposit Taxes. ))"
+    Glowing: true
+
+  How-Does-It-Work:
+    Material: "HEAD-<eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzU3NDcwMTBkODRhYTU2NDgzYjc1ZjYyNDNkOTRmMzRjNTM0NjAzNTg0YjJjYzY4YTQ1YmYzNjU4NDAxMDVmZCJ9fX0=>"
+    Displayname: "&8&l* &a&lHOW DOES IT WORK?"
+    Slot: 23
+    Lore:
+      - ""
+      - "&7This is a bank, you can &adeposit &7all your"
+      - "&7money here to keep them &asafe&7, your money"
+      - "&7kept in the bank will &aincrease &7thanks to"
+      - "&7the &a&ninterest&7, which gives you a percentage of"
+      - "&7your money in the &abank&7!"
+      - ""
+    Glowing: true
+
+  Upgrade:
+    Material: "DIAMOND"
+    Amount: 1
+    Slot: 32
+    Displayname: "&8&l[&a&lUPGRADE &9&lBANK&8&l]"
+    Lore:
+      Default:
+        - ""
+        - "&7Upgrade your bank to the next level!"
+        - ""
+        - "&7Level: &7%bankplus_level% &8-> &a%bankplus_next_level%"
+        - "&7Upgrade Cost: &a%bankplus_next_level_cost%"
+        - "&7Required Items: &b%bankplus_next_level_required_items%"
+        - ""
+        - "&bNew statistics:"
+        - " &8* &aCapacity: &f%bankplus_next_level_capacity%"
+        - " &8* &aInterest: &f%bankplus_next_level_interest_rate%"
+        - " &8* &aOffline interest: &f%bankplus_next_level_offline_interest_rate%"
+        - ""
+      3:
+        - ""
+        - "&2Your bank is maxed out!"
+        - ""
+        - "&bStatistics:"
+        - " &8* &aLevel: &b%bankplus_level%"
+        - " &8* &aCapacity: &f%bankplus_capacity%"
+        - " &8* &aInterest: &f%bankplus_interest_rate%"
+        - " &8* &aOffline interest: &f%bankplus_offline_interest_rate%"
+        - ""
+    Glowing: true
+    Actions:
+      - "[UPGRADE]"
+
+  DepositButton1:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 17
+    Displayname: "&8&l[&9&lDEPOSIT&8&l] &f500$"
+    Lore:
+      - ""
+      - "&7Deposit &a500$ &7in your bank."
+      - "&8Taxes with 500$: &f%bankplus_calculate_deposit_taxes_number_500%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[DEPOSIT] 500"
+
+  DepositButton2:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 16
+    Displayname: "&8&l[&9&lDEPOSIT&8&l] &f25%"
+    Lore:
+      - ""
+      - "&7Deposit &a25% &7of the money in your bank."
+      - "&8Taxes with 25%: &f%bankplus_calculate_deposit_taxes_percentage_25%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[DEPOSIT] 25%"
+
+  DepositButton3:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 25
+    Displayname: "&8&l[&9&lDEPOSIT&8&l] &f50%"
+    Lore:
+      - ""
+      - "&7Deposit &a50% &7of the money in your bank."
+      - "&8Taxes with 50%: &f%bankplus_calculate_deposit_taxes_percentage_25%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[DEPOSIT] 50%"
+
+  DepositButton4:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 26
+    Displayname: "&8&l[&9&lDEPOSIT&8&l] &fALL"
+    Lore:
+      - ""
+      - "&7Deposit &aall &7your the in your bank."
+      - "&8Taxes with all money: &f%bankplus_calculate_deposit_taxes_percentage_100%"
+      - ""
+    Glowing: true
+    Actions:
+      - "[DEPOSIT] 100%"
+
+  DepositButton5:
+    Material: "EMERALD"
+    Amount: 1
+    Slot: 34
+    Displayname: "&8&l[&9&lDEPOSIT&8&l] &fCUSTOM"
+    Lore:
+      - ""
+      - "&7Deposit a &acustom &7amount in your bank &a&nthrough chat&7."
+      - ""
+    Glowing: true
+    Actions:
+      - "[DEPOSIT] CUSTOM"
+```
+
+</details>
+
+**The main bank file is self-explanatory, here you can find few little advices.**
 
 # Bank Settings
 The settings of the bank allows you to **easily manage** who can access the bank, using the **access permission** and **changing the style** of the item shown in the multiple banks GUI (If enabling the multiple-banks feature in `multiple-banks.yml`)
