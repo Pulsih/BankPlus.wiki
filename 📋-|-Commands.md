@@ -1,5 +1,8 @@
 Command aliases: `bankp`, `bp`.
 
+> [!NOTE]
+> To view the command usage, type in chat the **base command** and it will show the complete usage.
+
 Command | Permission | Description
 ------------- | ------------- | -------------
 /banktop | bankplus.banktop | View the bankplus BankTop.
@@ -12,6 +15,7 @@ Command | Permission | Description
 /bank forceopen | bankplus.forceopen | Force a player to open the bank even if he doesn't have the permission (useful to make banks to be open only with npcs or similar things).
 /bank forceupgrade | bankplus.forceupgrade | Force the player to attempt a bank upgrade, the player must have enough money.
 /bank giveInterest | bankplus.giveinterest | Skip the cooldown and give the interest to all players, the cooldown will then be reset.
+/bank giveRequiredItems | bankplus.giverequireditems | Give to the selected player the required items of the specified bank & level.
 /bank help| bankplus.help | Show the help message.
 /bank interest | bankplus.interest | View the time left for the interest.
 /bank interestMillis | bankplus.interestmillis | View the time left for the interest in milliseconds.
