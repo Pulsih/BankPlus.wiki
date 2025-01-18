@@ -52,10 +52,7 @@ All you have to do is:
 
 And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
 
-# Extra Features
-The GUI items have **3 more extra features** to increase the customization even more.
-
-### 1. Head Material
+# Head Material
 From the version **2.0**, you can now use custom heads as item material, you will be able to use **3 different methods**:
 
 1. `Material: HEAD-%PLAYER%` | _Shows the head of the player that is opening the bank._
@@ -68,9 +65,7 @@ From the version **2.0**, you can now use custom heads as item material, you wil
 > You can find texture values from the website [Minecraft-Heads](https://minecraft-heads.com/custom-heads/search?searchword=), search your favourite head, select it, scroll down till you see a field called **For Developers:**, search the field **Value**, copy and paste it between <>.
 > ![image](https://github.com/Pulsih/BankPlus/assets/74119488/8e32d334-4b50-4292-bd0b-0af0e58d3bba)
 
-***
-
-### 2. Item Lore Based on Level
+# Item Lore Based on Level
 If you saw this particular GUI item in the config:
 <details>
   <summary>Upgrade Item</summary>
@@ -120,9 +115,7 @@ In this default example, the player will always see the Default lore, till he re
 
 You can use this trick with all the other items.
 
-***
-
-### 3. Multiple Item Slots
+# Multiple Item Slots
 If you want to **place** an item in **more slots at the same time**, without having to copy and paste it in the config, you can use this useful trick.
 
 In the **Slot** field, instead of specifying just a number (example: **Slot: 2**) you can use this format:
