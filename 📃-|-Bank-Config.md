@@ -1,7 +1,5 @@
 > [!TIP]
 > You can create as many banks as you want to create a multiple bank system, to do that just clone the [default bank file](https://github.com/Pulsih/BankPlus/blob/main/src/main/resources/banks/bankplus_main_gui_base_file.yml) in the same `banks folder` and change its name to what you prefer.
->
-> Check also the [extra features](https://github.com/Pulsih/BankPlus/wiki/%F0%9F%93%83-%7C-Bank-Config#extra-features) section to use the full potential of bankplus's bank configuration.
 
 <details>
   <summary>Main Bank Config</summary>
