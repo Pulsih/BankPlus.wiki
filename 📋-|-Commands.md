@@ -9,10 +9,10 @@ Command | Permission | Description
 /bank addall | bankplus.addall | Add the selected amount of money to all online players.
 /bank add | bankplus.add | Add the selected amount of money to the selected player.
 /bank balance | bankplus.balance | View your bank balance.
-/bank customDeposit | bankplus.customdeposit | Shouldn't be used as normal cmd, mainly used to create workaroud with menues that aren't made with the bankplus banks.
-/bank customWithdraw | bankplus.customwithdraw | Shouldn't be used as normal cmd, mainly used to create workaroud with menues that aren't made with the bankplus banks.
 /bank deposit | bankplus.deposit | Deposit an amount of money from your wallet (vault balance) to the bank.
+/bank forceDeposit | bankplus.forcedeposit | Force the specified target to do a deposit transaction.
 /bank forceopen | bankplus.forceopen | Force a player to open the bank even if he doesn't have the permission (useful to make banks to be open only with npcs or similar things).
+/bank forceWithdraw | bankplus.forcewithdraw | Force the specified target to do a withdraw transaction.
 /bank forceupgrade | bankplus.forceupgrade | Force the player to attempt a bank upgrade, the player must have enough money.
 /bank giveInterest | bankplus.giveinterest | Skip the cooldown and give the interest to all players, the cooldown will then be reset.
 /bank giveRequiredItems | bankplus.giverequireditems | Give to the selected player the required items of the specified bank & level.
