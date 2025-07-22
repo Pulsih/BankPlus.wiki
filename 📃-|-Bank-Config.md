@@ -4,6 +4,13 @@
 **The main bank file is self-explanatory, here you can find few little advices.**
 
 # Bank Levels
+```yaml
+Levels:
+  1:
+    ...
+  2:
+    ...
+```
 The bank levels are a way to bring players **bank upgrades**, they can change all sort of properties based on the bank level of the player.
 
 > [!TIP]
