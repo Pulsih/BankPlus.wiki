@@ -3,16 +3,13 @@
 
 **The main bank file is self-explanatory, here you can find few little advices.**
 
-# Bank Settings
-The settings of the bank allows you to **easily manage** who can access the bank, using the **access permission** and **changing the style** of the item shown in the multiple banks GUI (If enabling the multiple-banks feature in `multiple-banks.yml`)
-
 # Bank Levels
 The bank levels are a way to bring players **bank upgrades**, they can change all sort of properties based on the bank level of the player.
 
 > [!TIP]
 > To create new levels, copy and paste an already existing level and rename it to an higher level number, the levels don't necessarily have to be in order, but **you must not have gaps between levels** (Example: Available levels: 1, 2, 3 and 5, missing 4 -> Invalid level configuration).
 
-# GUI Items
+# GUI Items Customization
 The GUI items are the items **shown in the inventory** when opening the bank, you can customize them with a lot of possible configurations.
 
 - `Material` | _The material of the item._
@@ -24,31 +21,6 @@ The GUI items are the items **shown in the inventory** when opening the bank, yo
 - `Glowing` | _Choose if making the item glow or not._
 - `Actions` | _The actions list to run when the player clicks on the item (There is no limit to the actions)._
 - `ItemFlags` | _The item flags to add to the item._
-
-# **How to upgrade the actions to the new format?**
-
-If your old action looks like this:
-
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
-  
-  
-All you have to do is:
-
-- Rename `Action:` with `Actions:`
-
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
-
-
-- Get rid of all the lines under "Actions"
-
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/b5299796-91fe-4f15-a13c-41ae0e36e63c)
-
-- And now replace your action (in this example "Withdraw") with the new format style!
-  
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
-
-
-And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
 
 # Head Material
 From the version **2.0**, you can now use custom heads as item material, you will be able to use **3 different methods**:
@@ -126,3 +98,25 @@ Slot:
 ```
 
 And the item will be cloned on all 3 slots.
+
+# How to upgrade the actions to the new format? (Old)
+If your old action looks like this:
+
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/f9a8da0b-2b9a-47b4-9c83-16243fe0c345)
+  
+  
+All you have to do is:
+
+- Rename `Action:` with `Actions:`
+
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/aaf22c3e-4e56-42c9-ab43-13cfc4e592c0)
+
+- Get rid of all the lines under "Actions"
+
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/b5299796-91fe-4f15-a13c-41ae0e36e63c)
+
+- And now replace your action (in this example "Withdraw") with the new format style!
+  
+![image](https://github.com/Pulsih/BankPlus/assets/74119488/4c090acf-1c7f-4e84-b76d-b7b5815f360f)
+
+And you are done! To see the full list of available actions check [Item Actions](https://github.com/Pulsih/BankPlus/wiki/Bank-Config#item-actions).
