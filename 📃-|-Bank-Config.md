@@ -48,34 +48,34 @@ If you saw this particular GUI item in the config:
   <summary>Upgrade Item</summary>
 
 ```yaml
-Upgrade:
+  Upgrade:
     Material: "DIAMOND"
     Amount: 1
     Slot: 32
-    Displayname: "&8&l[&a&lUPGRADE &9&lBANK&8&l]"
+    Displayname: "<dark_gray><b>[<green><b>UPGRADE <blue><b>BANK<dark_gray><b>]"
     Lore:
       Default:
         - ""
-        - "&7Upgrade your bank to the next level!"
+        - "<gray>Upgrade your bank to the next level!"
         - ""
-        - "&7Level: &7%bankplus_level% &8-> &a%bankplus_next_level%"
-        - "&7Upgrade Cost: &a%bankplus_next_level_cost%"
-        - "&7Required Items: &b%bankplus_next_level_required_items%"
+        - "<gray>Level: <gray>%bankplus_level% <dark_gray>-> <green>%bankplus_next_level%"
+        - "<gray>Upgrade Cost: <green>%bankplus_next_level_cost%"
+        - "<gray>Required Items: <aqua>%bankplus_next_level_required_items%"
         - ""
-        - "&bNew statistics:"
-        - " &8* &aCapacity: &f%bankplus_next_level_capacity%"
-        - " &8* &aInterest: &f%bankplus_next_level_interest_rate%"
-        - " &8* &aOffline interest: &f%bankplus_next_level_offline_interest_rate%"
+        - "<aqua>New statistics:"
+        - " <dark_gray>* <green>Capacity: <white>%bankplus_next_level_capacity%"
+        - " <dark_gray>* <green>Interest: <white>%bankplus_next_level_interest_rate%"
+        - " <dark_gray>* <green>Offline interest: <white>%bankplus_next_level_offline_interest_rate%"
         - ""
       3:
         - ""
-        - "&2Your bank is maxed out!"
+        - "<dark_green>Your bank is maxed out!"
         - ""
-        - "&bStatistics:"
-        - " &8* &aLevel: &b%bankplus_level%"
-        - " &8* &aCapacity: &f%bankplus_capacity%"
-        - " &8* &aInterest: &f%bankplus_interest_rate%"
-        - " &8* &aOffline interest: &f%bankplus_offline_interest_rate%"
+        - "<aqua>Statistics:"
+        - " <dark_gray>* <green>Level: <aqua>%bankplus_level%"
+        - " <dark_gray>* <green>Capacity: <white>%bankplus_capacity%"
+        - " <dark_gray>* <green>Interest: <white>%bankplus_interest_rate%"
+        - " <dark_gray>* <green>Offline interest: <white>%bankplus_offline_interest_rate%"
         - ""
     Glowing: true
     Actions:
