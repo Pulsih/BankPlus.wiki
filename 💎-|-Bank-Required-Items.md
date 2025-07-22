@@ -51,3 +51,11 @@ This is a normal required item, it means that, for example, if you use a DIAMOND
 This is a custom required items, and can be obtained ONLY by using the command `/bankplus giveRequiredItems`.
 
 This is usefull to create bank upgrades with special items that cannot be obtained normally in minecraft.
+
+> [!NOTE]
+> BankPlus also offers a short way to define **normal require items**:
+> ```yaml
+> Required-Items: "DIAMOND-2,EMERALD-2"
+> ```
+> Use `,` to separate more items, the format is `ITEM_MATERIAL-Amount`, in this case, the player needs 2 diamonds and emeralds.
+
