@@ -1,10 +1,9 @@
-**Welcome to the BankPlus wiki!**
+# **Welcome to the BankPlus wiki!**
 
 Use the **navigator** at your right to find the topic that you were looking for.
 
-![image](https://github.com/Pulsih/BankPlus/assets/74119488/37deafda-551d-4d49-a55d-f17fd050a334)
-
-**Other useful links:**
+\
+**Useful links:**
 - [[Code page]](https://github.com/Pulsih/BankPlus)
 - [[Spigot page]](https://www.spigotmc.org/resources/%E2%9C%A8-bankplus-%E2%9C%A8.93130/)
 
