@@ -20,13 +20,13 @@
 Identifier | Support Formatting | Support Bank-Target| Description
 ------------- | ------------- | ------------- | -------------
 %bankplus_balance% | yes | yes | Returns the bank balance of the player.
-%bankplus_banktop_money_{num}% | no | no | Returns the money of the player in the selected position of the banktop. (config.yml to format)
-%bankplus_banktop_name_{num}% | no | no | Returns the name of the player in the selected position of the banktop.
+%bankplus_banktop_money_[position]% | no | no | Returns the money of the player in the selected position of the banktop. (config.yml to format)
+%bankplus_banktop_name_[position]% | no | no | Returns the name of the player in the selected position of the banktop.
 %bankplus_banktop_position% | no | no | Returns the position of the player in the banktop.
-%bankplus_calculate_deposit_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to deposit (num).
-%bankplus_calculate_deposit_taxes_percentage_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected percentage of player bank balance (num).
-%bankplus_calculate_withdraw_taxes_number_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to withdraw (num).
-%bankplus_calculate_withdraw_taxes_percentage_{num}% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of taxes (num).
+%bankplus_calculate_deposit_taxes_number_[amount]% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to deposit.
+%bankplus_calculate_deposit_taxes_percentage_[amount]% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected percentage of player bank balance.
+%bankplus_calculate_withdraw_taxes_number_[amount]% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of money to withdraw.
+%bankplus_calculate_withdraw_taxes_percentage_[amount]% | yes | yes | Returns the amount of money that would have been taken when making a transaction with the selected amount of taxes.
 %bankplus_capacity% | yes | yes | Returns the capacity of the bank.
 %bankplus_debt% | yes | no | Returns the debt of the player.
 %bankplus_deposit_taxes% | no | no | Returns taxes rate for the deposit transactions.
@@ -40,7 +40,7 @@ Identifier | Support Formatting | Support Bank-Target| Description
 %bankplus_next_level_cost% | yes | yes | Returns the price to upgrade the bank.
 %bankplus_next_level_interest_rate% | no | yes | Returns the next bank level interest rate.
 %bankplus_next_level_offline_interest_rate% | no | yes | Returns the next bank level offline interest rate.
-%bankplus_next_level_required_items% | no | yes | Returns the next bank level required item names.
+%bankplus_next_level_required_items[position]% | no | yes | Returns the next bank level required item names. `[position]` is optional, if you specify it, it will return the item in that position.
 %bankplus_next_offline_interest_rate% | no | yes | Returns the next level rate of the offline interest for that player.
 %bankplus_offline_interest_rate% | no | yes | Returns the rate of the offline interest for that player.
 %bankplus_withdraw_taxes% | no | no | Returns taxes rate for the withdraw transactions.
